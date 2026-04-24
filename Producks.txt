@@ -1,0 +1,3 @@
+Definition: A type of utility software designed to prevent, detect, and remove malicious software (malware) from computers, including viruses, worms, trojans, ransomware, spyware, and rootkits.
+Purpose: To protect system integrity, prevent data loss, and maintain privacy against cyber threats.
+How it Works: It runs in the background, performing real-time scanning of files and programs, automatic updates, and system-level security checks. 
